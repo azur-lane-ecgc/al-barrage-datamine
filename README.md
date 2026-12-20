@@ -54,7 +54,7 @@ bun run start  # Process data and lint (full pipeline)
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE.md).
+Copyright (C) 2025 Sam K. (therealsamyak). This project is licensed under the [GNU Affero General Public License v3.0 or later](LICENSE.md).
 
 ### Third-Party Content
 
